@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional - Creative Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f97316', // Orange-500
+                        secondary: '#ea580c', // Orange-600
+                        dark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <nav class="fixed w-full z-50 glass border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary">PORT<span class="text-dark">FOLIO</span></a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex space-x-6 items-center text-sm font-medium">
+                <a href="#home" class="hover:text-primary transition">Home</a>
+                <a href="#about" class="hover:text-primary transition">About</a>
+                <a href="#services" class="hover:text-primary transition">Services</a>
+                <a href="#features" class="hover:text-primary transition">Features</a>
+                <a href="#project" class="hover:text-primary transition">Project</a>
+                <a href="#team" class="hover:text-primary transition">Team</a>
+                <a href="#pricing" class="hover:text-primary transition">Pricing</a>
+                <a href="#blog" class="hover:text-primary transition">Blog</a>
+                <a href="#contact" class="px-5 py-2 bg-primary text-white rounded-full hover:bg-secondary transition shadow-lg shadow-orange-200">Hubungi Kami</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="lg:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 bg-gradient-to-br from-orange-50 to-white">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2" data-aos="fade-up">
+                <span class="px-4 py-1 bg-orange-100 text-primary rounded-full text-sm font-semibold">Kreativitas Tanpa Batas</span>
+                <h1 class="text-5xl lg:text-6xl font-extrabold text-dark mt-6 leading-tight">Solusi Digital <span class="text-primary">Terbaik</span> Untuk Bisnis Anda</h1>
+                <p class="text-gray-600 mt-6 text-lg max-w-lg">Kami membantu brand Anda tumbuh lebih cepat dengan strategi desain dan pengembangan web yang inovatif.</p>
+                <div class="mt-10 flex space-x-4">
+                    <a href="#project" class="px-8 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-secondary shadow-xl shadow-orange-200 transition">Lihat Portofolio</a>
+                    <a href="#about" class="px-8 py-3 border border-primary text-primary rounded-lg font-semibold hover:bg-orange-50 transition">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 mt-12 lg:mt-0">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Dashboard Bisnis Digital" class="rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Tim Sedang Bekerja" class="rounded-2xl shadow-lg">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-dark">Tentang Kami</h2>
+                    <div class="w-20 h-1.5 bg-primary mt-2 mb-6"></div>
+                    <p class="text-gray-600 leading-relaxed mb-6">Kami adalah tim ahli yang berdedikasi untuk memberikan hasil maksimal bagi klien kami. Berbekal pengalaman lebih dari 10 tahun, kami mengerti bagaimana cara membangun platform digital yang tidak hanya indah, tapi juga fungsional.</p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-primary"></i> Berorientasi pada hasil nyata</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-primary"></i> Desain user-centric yang modern</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-primary"></i> Dukungan teknis 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold">Layanan Kami</h2>
+            <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Kami menawarkan berbagai solusi digital yang disesuaikan dengan kebutuhan spesifik bisnis Anda.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition border-b-4 border-transparent hover:border-primary">
+                    <div class="w-16 h-16 bg-orange-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Web Development</h3>
+                    <p class="text-gray-500">Website responsif, cepat, dan aman untuk meningkatkan kredibilitas bisnis Anda.</p>
+                </div>
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition border-b-4 border-transparent hover:border-primary">
+                    <div class="w-16 h-16 bg-orange-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI/UX Design</h3>
+                    <p class="text-gray-500">Antarmuka pengguna yang intuitif untuk pengalaman pelanggan yang lebih baik.</p>
+                </div>
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition border-b-4 border-transparent hover:border-primary">
+                    <div class="w-16 h-16 bg-orange-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p class="text-gray-500">Strategi pemasaran digital untuk menjangkau lebih banyak pelanggan potensial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold">Fitur Unggulan</h2>
+                <p class="text-gray-400 mt-4">Alasan mengapa ribuan klien mempercayakan proyek mereka kepada kami.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <i class="fas fa-rocket text-4xl text-primary mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Performa Cepat</h4>
+                    <p class="text-gray-400 text-sm">Optimasi kecepatan loading untuk SEO terbaik.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-lock text-4xl text-primary mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Keamanan Tinggi</h4>
+                    <p class="text-gray-400 text-sm">Proteksi data berlapis untuk ketenangan Anda.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-mobile-alt text-4xl text-primary mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Mobile Ready</h4>
+                    <p class="text-gray-400 text-sm">Tampilan sempurna di semua ukuran layar.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-cog text-4xl text-primary mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Kustomisasi Mudah</h4>
+                    <p class="text-gray-400 text-sm">Sesuaikan desain dengan identitas brand Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="project" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center">Proyek Terkini</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" alt="E-commerce App" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent opacity-0 group-hover:opacity-90 transition-opacity flex flex-col justify-end p-6">
+                        <h4 class="text-white font-bold text-xl">E-Commerce Platform</h4>
+                        <p class="text-gray-300 text-sm">Toko Online Modern</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600" alt="SaaS Dashboard" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent opacity-0 group-hover:opacity-90 transition-opacity flex flex-col justify-end p-6">
+                        <h4 class="text-white font-bold text-xl">SaaS Dashboard</h4>
+                        <p class="text-gray-300 text-sm">Manajemen Data Bisnis</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600" alt="Portfolio Dev" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent opacity-0 group-hover:opacity-90 transition-opacity flex flex-col justify-end p-6">
+                        <h4 class="text-white font-bold text-xl">Developer Portfolio</h4>
+                        <p class="text-gray-300 text-sm">Web Personal Kreatif</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Tim Profesional Kami</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="Anggota Tim 1" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-orange-50">
+                    <h4 class="font-bold">Andi Pratama</h4>
+                    <p class="text-primary text-sm font-medium">CEO & Founder</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <img src="https://i.pravatar.cc/150?u=2" alt="Anggota Tim 2" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-orange-50">
+                    <h4 class="font-bold">Siti Rahma</h4>
+                    <p class="text-primary text-sm font-medium">Head of Design</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <img src="https://i.pravatar.cc/150?u=3" alt="Anggota Tim 3" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-orange-50">
+                    <h4 class="font-bold">Budi Santoso</h4>
+                    <p class="text-primary text-sm font-medium">Senior Developer</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <img src="https://i.pravatar.cc/150?u=4" alt="Anggota Tim 4" class="w-24 h-24 rounded-full mx-auto mb-4 border-4 border-orange-50">
+                    <h4 class="font-bold">Maya Indah</h4>
+                    <p class="text-primary text-sm font-medium">Project Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Paket Harga</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Basic -->
+                <div class="p-8 border rounded-2xl hover:border-primary transition group">
+                    <h4 class="text-xl font-bold mb-2">Personal</h4>
+                    <div class="text-4xl font-extrabold mb-6">Rp 1jt <span class="text-sm font-normal text-gray-500">/proyek</span></div>
+                    <ul class="space-y-4 mb-8 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 1 Halaman Utama</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Responsif Design</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Gratis Domain .com</li>
+                        <li class="opacity-40"><i class="fas fa-times mr-2"></i> E-commerce Ready</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-lg border border-primary text-primary group-hover:bg-primary group-hover:text-white transition">Pilih Paket</button>
+                </div>
+                <!-- Pro -->
+                <div class="p-8 border-2 border-primary rounded-2xl relative shadow-xl shadow-orange-100 scale-105 bg-white">
+                    <span class="absolute top-0 right-8 transform -translate-y-1/2 bg-primary text-white text-xs px-3 py-1 rounded-full font-bold uppercase">Terlaris</span>
+                    <h4 class="text-xl font-bold mb-2">Business</h4>
+                    <div class="text-4xl font-extrabold mb-6">Rp 3jt <span class="text-sm font-normal text-gray-500">/proyek</span></div>
+                    <ul class="space-y-4 mb-8 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Hingga 10 Halaman</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Fitur SEO Advance</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Integrasi Media Sosial</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> CMS Editor</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-lg bg-primary text-white hover:bg-secondary transition">Pilih Paket</button>
+                </div>
+                <!-- Enterprise -->
+                <div class="p-8 border rounded-2xl hover:border-primary transition group">
+                    <h4 class="text-xl font-bold mb-2">Enterprise</h4>
+                    <div class="text-4xl font-extrabold mb-6">Custom</div>
+                    <ul class="space-y-4 mb-8 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Unlimited Pages</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Custom Functional</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Full Maintenance</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Dedicated Server</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-lg border border-primary text-primary group-hover:bg-primary group-hover:text-white transition">Hubungi Kami</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-orange-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Kata Klien Kami</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="max-w-md bg-white p-8 rounded-2xl shadow-sm text-left">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-gray-600 mb-6">"Layanan yang sangat profesional! Website bisnis saya selesai lebih cepat dari jadwal dan hasilnya melebihi ekspektasi."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=10" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h5 class="font-bold">Rina Sari</h5>
+                            <p class="text-xs text-gray-500">Pemilik Butik Online</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="max-w-md bg-white p-8 rounded-2xl shadow-sm text-left">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-gray-600 mb-6">"Tim yang sangat responsif. Setiap revisi dikerjakan dengan detail. Sangat direkomendasikan untuk UMKM."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=11" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h5 class="font-bold">Dedi Kurniawan</h5>
+                            <p class="text-xs text-gray-500">CEO Tech Startup</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-12">FAQ</h2>
+            <div class="space-y-4">
+                <div class="border rounded-xl p-4">
+                    <button class="w-full flex justify-between items-center font-bold text-left focus:outline-none" onclick="toggleFaq(1)">
+                        Berapa lama pengerjaan satu website?
+                        <i class="fas fa-chevron-down text-primary" id="faq-icon-1"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-ans-1">
+                        Tergantung kompleksitas, biasanya untuk landing page membutuhkan waktu 1-2 minggu pengerjaan.
+                    </div>
+                </div>
+                <div class="border rounded-xl p-4">
+                    <button class="w-full flex justify-between items-center font-bold text-left focus:outline-none" onclick="toggleFaq(2)">
+                        Apakah website sudah termasuk hosting?
+                        <i class="fas fa-chevron-down text-primary" id="faq-icon-2"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-ans-2">
+                        Ya, semua paket kami sudah mencakup domain dan hosting gratis untuk tahun pertama.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Artikel Terbaru</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-primary text-xs font-bold uppercase tracking-wider">Tips & Trik</span>
+                        <h4 class="font-bold text-xl mt-2">Pentingnya UI/UX untuk Konversi Penjualan</h4>
+                        <p class="text-gray-500 text-sm mt-3">Pelajari bagaimana desain yang tepat bisa meningkatkan penjualan hingga 200%...</p>
+                        <a href="#" class="mt-4 inline-block text-primary font-bold text-sm">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-primary text-xs font-bold uppercase tracking-wider">Bisnis Digital</span>
+                        <h4 class="font-bold text-xl mt-2">Tren Web Design Tahun 2024</h4>
+                        <p class="text-gray-500 text-sm mt-3">Gaya desain minimalis dan penggunaan elemen 3D semakin populer di tahun ini...</p>
+                        <a href="#" class="mt-4 inline-block text-primary font-bold text-sm">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=600" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-primary text-xs font-bold uppercase tracking-wider">SEO</span>
+                        <h4 class="font-bold text-xl mt-2">Cara Website Masuk Halaman Utama Google</h4>
+                        <p class="text-gray-500 text-sm mt-3">Strategi konten dan teknis SEO yang wajib Anda terapkan pada website baru...</p>
+                        <a href="#" class="mt-4 inline-block text-primary font-bold text-sm">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-dark rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+                <div class="lg:w-1/3 bg-primary p-12 text-white">
+                    <h3 class="text-2xl font-bold mb-6">Info Kontak</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope text-xl"></i>
+                            <span>hello@agency.com</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone-alt text-xl"></i>
+                            <span>+62 812 3456 7890</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                            <span>Jakarta South, Indonesia</span>
+                        </div>
+                    </div>
+                    <div class="mt-12 flex space-x-4">
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-white hover:text-primary transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-white hover:text-primary transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-white hover:text-primary transition"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="lg:w-2/3 p-12">
+                    <h3 class="text-2xl font-bold text-white mb-8">Kirim Pesan</h3>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Nama Lengkap" class="bg-gray-800 border-none rounded-lg p-3 text-white focus:ring-2 focus:ring-primary outline-none">
+                            <input type="email" placeholder="Alamat Email" class="bg-gray-800 border-none rounded-lg p-3 text-white focus:ring-2 focus:ring-primary outline-none">
+                        </div>
+                        <input type="text" placeholder="Subjek" class="w-full bg-gray-800 border-none rounded-lg p-3 text-white focus:ring-2 focus:ring-primary outline-none">
+                        <textarea rows="4" placeholder="Pesan Anda" class="w-full bg-gray-800 border-none rounded-lg p-3 text-white focus:ring-2 focus:ring-primary outline-none"></textarea>
+                        <button type="button" class="px-10 py-3 bg-primary text-white rounded-lg font-bold hover:bg-secondary transition">Kirim Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-16 pb-8 border-t border-gray-200">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12 text-center md:text-left">
+            <div>
+                <a href="#" class="text-2xl font-bold text-primary">PORTFOLIO</a>
+                <p class="text-gray-500 mt-4 text-sm">Partner digital terbaik untuk mengubah ide cemerlang Anda menjadi kenyataan yang sukses di dunia maya.</p>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Menu Cepat</h5>
+                <ul class="space-y-3 text-gray-600 text-sm">
+                    <li><a href="#about" class="hover:text-primary">Tentang Kami</a></li>
+                    <li><a href="#services" class="hover:text-primary">Layanan</a></li>
+                    <li><a href="#project" class="hover:text-primary">Portofolio</a></li>
+                    <li><a href="#blog" class="hover:text-primary">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Layanan</h5>
+                <ul class="space-y-3 text-gray-600 text-sm">
+                    <li>Web Development</li>
+                    <li>UI/UX Design</li>
+                    <li>SEO Optimization</li>
+                    <li>Social Media Management</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Newsletter</h5>
+                <p class="text-gray-500 text-sm mb-4">Dapatkan info terbaru seputar dunia teknologi digital.</p>
+                <div class="flex">
+                    <input type="text" placeholder="Email" class="p-2 border rounded-l-lg w-full outline-none focus:ring-1 focus:ring-primary">
+                    <button class="bg-primary text-white px-4 rounded-r-lg"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 pt-8 border-t border-gray-200 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 Creative Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center opacity-0 invisible transition-all duration-300 hover:bg-secondary z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Menu toggle untuk mobile
+        const btn = document.getElementById('menu-btn');
+        // Fitur FAQ toggle
+        function toggleFaq(id) {
+            const ans = document.getElementById(`faq-ans-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            ans.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Fitur Back to Top
+        const backToTop = document.getElementById('backToTop');
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        };
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
